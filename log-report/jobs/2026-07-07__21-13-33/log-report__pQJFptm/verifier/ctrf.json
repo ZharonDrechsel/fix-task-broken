@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783480437.9446297,
+            "stop": 1783480438.0090292
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.003147213000033844,
+                "start": 1783480437.9680407,
+                "stop": 1783480437.9735277,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.002469560999998066,
+                "start": 1783480437.9746034,
+                "stop": 1783480438.0026147,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"Verifies criterion 2: total_requests matches the number of log lines.\"\"\"\n        data = json.loads(Path(\"/app/report.json\").read_text())\n>       assert data[\"total_requests\"] == 6, f\"expected 6 total_requests, got {data.get('total_requests')}\"\nE       AssertionError: expected 6 total_requests, got 12\nE       assert 12 == 6\n\n/tests/test_outputs.py:12: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0017881759999625046,
+                "start": 1783480438.004056,
+                "stop": 1783480438.0065913,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.000994746000003488,
+                "start": 1783480438.0071354,
+                "stop": 1783480438.0085895,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
